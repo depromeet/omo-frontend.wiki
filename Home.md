@@ -23,5 +23,6 @@
 - chore : 위에 있는 것들 외에 싹다~~
 
 ## PR Title
+> e.g. feature/OMO-23/디자인수정
 
-[branch name]/내용
+[branch name]/[JIRA-TICKET-NUM]/내용
