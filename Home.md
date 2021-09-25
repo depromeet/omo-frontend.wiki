@@ -14,6 +14,7 @@
 
 
 ## Branch Rule
+> e.g. feature/OMO-23
 
 - feature : 기능 구현
 - fix : 오류 수정
